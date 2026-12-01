@@ -1519,6 +1519,9 @@ select:focus-visible {
   max-width: 1020px;
   margin-inline: auto;
 }
+#goal-faq {
+  padding-bottom: 0;
+}
 .segment-results {
   position: relative;
   isolation: isolate;
