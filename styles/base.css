@@ -1522,6 +1522,10 @@ select:focus-visible {
 .segment-results {
   max-width: 1440px;
   margin: 100px auto 0;
+  padding: clamp(28px, 4vw, 56px);
+  border: 1px solid rgba(226, 182, 92, 0.22);
+  border-radius: 24px;
+  background: #302013;
   text-align: center;
 }
 .segment-results-grid {
