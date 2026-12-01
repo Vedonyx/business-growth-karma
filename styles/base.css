@@ -1519,6 +1519,62 @@ select:focus-visible {
   max-width: 1020px;
   margin-inline: auto;
 }
+.segment-results {
+  max-width: 1440px;
+  margin: 100px auto 0;
+  text-align: center;
+}
+.segment-results-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.segment-results-grid figure {
+  margin: 0;
+  min-width: 0;
+}
+.segment-results-grid figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  color: #f5d18a;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.segment-results-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.segment-results-cta {
+  display: inline-block;
+  margin-top: 36px;
+  padding: 13px 24px;
+  border: 1px solid #e2b65c;
+  border-radius: 8px;
+  background: #dba22d;
+  color: #160f06;
+  font-weight: 700;
+  text-decoration: none;
+}
+@media (max-width: 900px) {
+  .segment-results-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 480px) {
+  .segment-results {
+    margin-top: 70px;
+  }
+  .segment-results-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 320px;
+    margin-inline: auto;
+  }
+}
 .pillar-access-box-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
